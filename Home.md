@@ -1,6 +1,6 @@
-#  Jira to Github integration
+#  Jira to Github integration testing
 
-Initial testing; for project management
+Testing the process of going from epic/feature/gantt using Jira to github projects
 
 If I find anything useful, I will document it here
 
