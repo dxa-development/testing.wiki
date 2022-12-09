@@ -1,4 +1,4 @@
-* Jira to Github integration *
+#  Jira to Github integration
 
 Initial testing; for project management
 
